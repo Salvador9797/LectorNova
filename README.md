@@ -4,9 +4,9 @@
 
 ## Descargar
 
-[**⬇️ Descargar LectorNova 1.6.7 para Android**](https://github.com/ip770/LectorNova/releases/download/v1.6.7/LectorNova-1.6.7.apk)
+[**⬇️ Descargar LectorNova 1.6.7 para Android**](https://github.com/Salvador9797/LectorNova/releases/download/v1.6.7/LectorNova-1.6.7.apk)
 
-También puedes abrir la [página de versiones de LectorNova](https://github.com/ip770/LectorNova/releases) y descargar el archivo `LectorNova-1.6.7.apk` desde **Assets**.
+También puedes abrir la [página de versiones de LectorNova](https://github.com/Salvador9797/LectorNova/releases) y descargar el archivo `LectorNova-1.6.7.apk` desde **Assets**.
 
 - Android 8.0 o posterior.
 - Paquete: `app.lectornova`.
